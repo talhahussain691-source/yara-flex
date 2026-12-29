@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>YARA Flex wholesale homepage</title>
 <meta name="robots" content="noindex">
+<title>YARA Flex wholesale homepage</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500..800;1,800&amp;family=Inter:wght@400;500;600&amp;display=swap">
 <style>
@@ -19,6 +19,8 @@ section[id]{scroll-margin-top:76px}
 #top{scroll-margin-top:200px}
 .nav a,.foot a{text-decoration:none;color:#EEF5F6}
 .nav a:hover,.foot a:hover{color:#EEF5F6;text-decoration:underline;text-decoration-color:#8EF2EA;text-decoration-thickness:2px;text-underline-offset:7px}
+.nav-btn:hover,.nav-btn.cur,.nav a[aria-current]{text-decoration:underline;text-decoration-color:#8EF2EA;text-decoration-thickness:2px;text-underline-offset:7px}.nav a.drop:hover{background:#1D2B33;text-decoration:none}
+#authenticate{scroll-margin-top:150px}
 .cta:hover{background:rgba(142,242,234,.16)!important}
 .btn1:hover{background:#C6F9F5!important;color:#0D171C}.btn2:hover{border-color:#8EF2EA!important;color:#EEF5F6}
 @keyframes settle{from{transform:scale(1.05)}to{transform:none}}
@@ -35,8 +37,8 @@ section[id]{scroll-margin-top:76px}
 .form-bg{top:40px!important;left:0!important;width:100%!important;height:420px!important;opacity:.36;background-size:cover!important}
 .wave-bg{width:620px!important;height:413px!important;top:-130px!important;right:-250px!important;opacity:.4!important}}
 @media (max-width:420px){.btn1,.btn2{width:100%;justify-content:center}}
-@media (max-width:980px){.nav{display:none!important}.menu-btn{display:inline-flex}}
-@media (min-width:981px){.menu{display:none!important}.copy{margin-left:auto!important}}
+@media (max-width:920px){.nav{display:none!important}.menu-btn{display:inline-flex}}
+@media (min-width:921px){.menu{display:none!important}.copy{margin-left:auto!important}}
 @media (min-width:360px) and (max-width:640px){.shelf{grid-template-columns:repeat(3,1fr)!important;gap:22px 10px!important}.shelf>div:last-child{grid-column:1/-1}}
 @media (max-width:359px){.cta{display:none!important}}
 .range{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:transparent;cursor:pointer}
@@ -51,32 +53,41 @@ section[id]{scroll-margin-top:76px}
 <div style="font-family: 'Inter', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #0D171C; background: #EEF5F6">
 
 <div class="dark" style="background: #000000; color: #FFFFFF; border-bottom: 1px solid #1D2B33">
-<div class="warn" style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(20px, 4vw, 60px); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4px 16px">
+<div class="warn" style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(20px, 4vw, 60px); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4px 16px; position: relative">
 <p style="margin: 0; grid-column: 2; text-align: center; text-wrap: balance; font-family: Arial, sans-serif; font-weight: 700; font-size: clamp(15px, 1.4vw, 19px); line-height: 1.35">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</p>
 <p class="age" style="margin: 0; text-align: right; white-space: nowrap; font-size: 15px; font-weight: 600; color: #FFFFFF">21+ only</p>
 </div>
 </div>
 
 <header class="dark" style="position: sticky; top: 0; z-index: 20; margin-bottom: -77px; background: rgba(7,13,18,0.92); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); color: #EEF5F6; border-bottom: 1px solid rgba(180,200,206,0.16)">
-<div style="max-width: 1360px; margin: 0 auto; padding: 12px clamp(20px, 4vw, 60px); min-height: 76px; display: flex; align-items: center; gap: 12px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 8px clamp(20px, 4vw, 60px); min-height: 76px; display: flex; align-items: center; gap: 12px">
 <a href="#top" style="display: flex; align-items: center; min-height: 44px; margin-right: auto"><img src="img/yara-logo-white.svg" alt="YARA" style="width: clamp(108px, 11vw, 148px); height: auto; display: block"></a>
-<nav class="nav" aria-label="Main" style="display: flex; gap: 32px; margin-right: 24px; font-size: 16px; font-weight: 500">
-<a href="#products" style="min-height: 44px; display: flex; align-items: center">Products</a>
-<a href="#cases" style="min-height: 44px; display: flex; align-items: center">Value cases</a>
-<a href="#markets" style="min-height: 44px; display: flex; align-items: center">Markets</a>
-<a href="#specs" style="min-height: 44px; display: flex; align-items: center">Specs and packs</a>
-<a href="#flavors" style="min-height: 44px; display: flex; align-items: center">Flavors</a>
+<nav class="nav" aria-label="Main" style="display: flex; align-items: center; gap: 32px; margin-right: 24px; font-size: 16px; font-weight: 500">
+<a href="#top" aria-current="page" style="min-height: 44px; display: flex; align-items: center; white-space: nowrap">Home</a>
+<div data-leave="closeProd" data-key="prodKey" style="position: relative">
+<button class="nav-btn" type="button" data-click="toggleProd" aria-expanded="false" data-expanded="prodOpen" aria-controls="prod-menu" style="min-height: 44px; display: flex; align-items: center; white-space: nowrap; gap: 9px; padding: 0; border: 0; background: transparent; color: #EEF5F6; cursor: pointer; font-size: 16px; font-weight: 500">Products <svg aria-hidden="true" width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1.5l5 5 5-5"></path></svg></button>
+<div data-show="prodOpen" hidden><div id="prod-menu" style="position: absolute; top: 100%; left: -22px; padding-top: 14px"><div style="min-width: 236px; padding: 8px; border-radius: 8px; background: #0D171C; border: 1px solid #2A3D47; box-shadow: 0 18px 44px -12px rgba(0,0,0,0.7); display: flex; flex-direction: column">
+<a class="drop" href="flex.html" data-click="closeProd" style="min-height: 46px; display: flex; align-items: center; padding: 0 14px; border-radius: 6px; white-space: nowrap">YARA Flex</a>
+<a class="drop" href="#products" data-click="closeProd" style="min-height: 46px; display: flex; align-items: center; padding: 0 14px; border-radius: 6px; white-space: nowrap">Kits and pods</a>
+<a class="drop" href="#flavors" data-click="closeProd" style="min-height: 46px; display: flex; align-items: center; padding: 0 14px; border-radius: 6px; white-space: nowrap">Flavors</a>
+<a class="drop" href="#specs" data-click="closeProd" style="min-height: 46px; display: flex; align-items: center; padding: 0 14px; border-radius: 6px; white-space: nowrap">Specs and pack sizes</a>
+</div></div></div>
+</div>
+<a href="#authenticate" style="min-height: 44px; display: flex; align-items: center; white-space: nowrap">Authenticate</a>
+<a href="#inquiry" style="min-height: 44px; display: flex; align-items: center; white-space: nowrap">Support</a>
 </nav>
-<a class="cta" href="#inquiry" style="flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid rgba(142,242,234,0.65); background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; text-decoration: none">Get pricing</a>
+<a class="cta" href="#inquiry" style="flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid rgba(142,242,234,0.65); background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; text-decoration: none">Wholesale</a>
 <button class="menu-btn" type="button" data-click="toggleMenu" aria-expanded="false" data-expanded="menuOpen" aria-controls="menu" style="flex: none; align-items: center; justify-content: center; min-width: 76px; min-height: 48px; padding: 0 14px; border: 1.5px solid #66848F; border-radius: 8px; background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; cursor: pointer"><span data-t="menuLabel"></span></button>
 </div>
 <div data-show="menuOpen" hidden><nav id="menu" class="menu nav-m" aria-label="Menu" style="border-top: 1px solid #1D2B33; padding: 6px clamp(20px, 4vw, 60px) 18px; display: flex; flex-direction: column">
-<a href="#products" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Products</a>
-<a href="#cases" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Value cases</a>
-<a href="#markets" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Markets</a>
-<a href="#specs" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Specs and packs</a>
+<a href="#top" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Home</a>
+<a href="flex.html" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">YARA Flex</a>
+<a href="#products" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Kits and pods</a>
 <a href="#flavors" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Flavors</a>
-<a href="#inquiry" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Contact</a>
+<a href="#specs" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Specs and pack sizes</a>
+<a href="#authenticate" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Authenticate</a>
+<a href="#inquiry" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Support</a>
+<a href="#inquiry" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Wholesale</a>
 </nav></div>
 </header>
 
@@ -120,6 +131,7 @@ section[id]{scroll-margin-top:76px}
 <div style="height: 268px; background: #FFFFFF; border: 1px solid #D3E0E3; border-radius: 12px; display: flex; align-items: center; justify-content: center"><img src="img/box-blue-razz-ice.webp" alt="YARA Flex starter kit box in Blue Razz Ice" style="height: 250px; width: auto; display: block"></div>
 <h3 style="margin: 8px 0 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">The kit</h3>
 <p style="margin: 0; color: #3B4C57">A rechargeable device and one flavor pod. 0% nicotine, printed on the front of every box.</p>
+<a href="flex.html" style="align-self: flex-start; display: flex; align-items: center; min-height: 44px; margin-top: -8px; font-weight: 600">See YARA Flex up close</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px">
 <div style="height: 268px; background: #FFFFFF; border: 1px solid #D3E0E3; border-radius: 12px; display: flex; align-items: center; justify-content: center"><img src="img/pod-mint.webp" alt="YARA Flex flavor pod in Miami Mint" style="height: 236px; width: auto; display: block"></div>
@@ -315,7 +327,7 @@ section[id]{scroll-margin-top:76px}
 <tr><th scope="row" style="width: 38%; text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Coil</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Dual mesh</td></tr>
 <tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Airflow</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Adjustable</td></tr>
 <tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Charging</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">USB-C</td></tr>
-<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Authenticity</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Scratch-to-verify label and batch number on every box</td></tr>
+<tr id="authenticate"><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Authenticity</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Scratch-to-verify label and batch number on every box</td></tr>
 </tbody></table>
 <div>
 <table class="t" style="width: 100%; font-size: 17px; margin-top: -8px">
@@ -404,6 +416,7 @@ section[id]{scroll-margin-top:76px}
 </nav>
 <nav aria-label="Your business">
 <h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 600; line-height: 1.4; color: #8FAAB3">Your business</h2>
+<a href="flex.html" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">YARA Flex</a>
 <a href="#savings" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Savings calculator</a>
 <a href="#stores" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">For stores</a>
 <a href="#inquiry" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Get wholesale pricing</a>
@@ -428,7 +441,7 @@ class DCLogic { constructor(p) { this.props = p || {}; } setState(s) { Object.as
 class Component extends DCLogic {
 constructor(props) {
 super(props);
-this.state = { st: 'MN', kits: '1000', price: '10', cell: '2', off: '2.8', sent: false, menu: false };
+this.state = { st: 'MN', kits: '1000', price: '10', cell: '2', off: '2.8', sent: false, menu: false, prod: false };
 }
 renderVals() {
 const s = this.state;
@@ -469,6 +482,10 @@ shelf: cents(30 - off$), keep: cents(30 - off$ - 13.9),
 menuOpen: s.menu, menuLabel: s.menu ? 'Close' : 'Menu',
 toggleMenu: () => this.setState({ menu: !this.state.menu }),
 closeMenu: () => this.setState({ menu: false }),
+prodOpen: s.prod,
+toggleProd: () => this.setState({ prod: !this.state.prod }),
+closeProd: () => this.setState({ prod: false }),
+prodKey: (e) => { if (e.key === 'Escape') this.setState({ prod: false }); },
 sent: s.sent,
 send: (e) => { e.preventDefault(); this.setState({ sent: true }); }
 };
@@ -483,9 +500,13 @@ all('data-vt').forEach((e) => e.setAttribute('aria-valuetext', v[e.dataset.vt] +
 all('data-pressed').forEach((e) => e.setAttribute('aria-pressed', String(v[e.dataset.pressed])));
 all('data-expanded').forEach((e) => e.setAttribute('aria-expanded', String(v[e.dataset.expanded])));
 all('data-bg').forEach((e) => { e.style.background = v[e.dataset.bg]; e.style.color = v[e.dataset.fg]; });
+all('data-css').forEach((e) => e.dataset.css.split(';').forEach((c) => { const [p, pre, k] = c.split('|'); e.style.setProperty(p, pre + v[k]); }));
+all('data-al').forEach((e) => e.setAttribute('aria-label', v[e.dataset.al]));
 all('data-show').forEach((e) => { e.hidden = !v[e.dataset.show]; });
 }
 all('data-click').forEach((e) => e.addEventListener('click', () => app.renderVals()[e.dataset.click]()));
+all('data-leave').forEach((e) => e.addEventListener('mouseleave', () => app.renderVals()[e.dataset.leave]()));
+all('data-key').forEach((e) => e.addEventListener('keydown', (ev) => app.renderVals()[e.dataset.key](ev)));
 all('data-input').forEach((e) => e.addEventListener('input', (ev) => app.renderVals()[e.dataset.input](ev)));
 all('data-submit').forEach((e) => e.addEventListener('submit', (ev) => app.renderVals()[e.dataset.submit](ev)));
 draw();
