@@ -19,12 +19,19 @@ section[id]{scroll-margin-top:76px}
 #top{scroll-margin-top:200px}
 .nav a,.foot a{text-decoration:none;color:#EEF5F6}
 .nav a:hover,.foot a:hover{color:#EEF5F6;text-decoration:underline;text-decoration-color:#8EF2EA;text-decoration-thickness:2px;text-underline-offset:7px}
-.cta:hover{background:#C6F9F5!important}
+.cta:hover{background:rgba(142,242,234,.16)!important}
+.btn1:hover{background:#C6F9F5!important;color:#0D171C}.btn2:hover{border-color:#8EF2EA!important;color:#EEF5F6}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+.hero-bg{transform-origin:55% 60%;animation:settle 1.8s cubic-bezier(.2,.7,.2,1)}
+@media (min-width:1101px){.lede{max-width:min(27em,36.5vw)!important}}
+@media (prefers-reduced-motion:reduce){.hero-bg{animation:none}}
 .menu-btn{display:none}
+@media (max-width:820px){.warn{grid-template-columns:1fr!important}.warn p{grid-column:1!important;text-align:center!important}}
 .band-pic{display:none}
 @media (max-width:1199px){.band-bg{display:none}.band-txt{min-height:0!important;padding-top:56px!important}.band-pic{display:block;margin-top:20px;aspect-ratio:1620/925;max-height:560px;width:100%;background:url('img/band-specs.webp') 16.4% 50% / 190.5% auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%)}
 .flow{min-height:0!important;padding:48px 0 20px}.foot-bg{display:flex;flex-direction:column-reverse}.foot-bg>div:last-child{width:100%}.flow-bg{position:relative!important;left:auto!important;width:100%!important;height:auto!important;aspect-ratio:1800/704;background:url('img/band-flow.webp') 57.9% 50% / 152.8% auto no-repeat!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important}}
-@media (max-width:1100px){.hero-bg{display:none}.hero-gap{flex:0 0 calc(100% + 2*clamp(20px,4vw,60px))!important;margin:0 calc(-1*clamp(20px,4vw,60px));height:clamp(540px,58vw,640px)!important;background:url('img/hero-flex.webp') center top / max(927px,100vw) auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 60px,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 60px,#000 88%,transparent 100%)}}
+@media (max-width:1100px){.hero-bg,.hero-shade{display:none}.hero-gap{flex:0 0 calc(100% + 2*clamp(20px,4vw,60px))!important;margin:-24px calc(-1*clamp(20px,4vw,60px)) 0;height:clamp(560px,60vw,680px)!important;background:url('img/hero-stage.webp') center calc(-.09*max(927px,100vw)) / max(927px,100vw) auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 80px,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 80px,#000 84%,transparent 100%)}}
+@media (max-width:420px){.btn1,.btn2{width:100%;justify-content:center}}
 @media (max-width:980px){.nav{display:none!important}.menu-btn{display:inline-flex}}
 @media (min-width:981px){.menu{display:none!important}.copy{margin-left:auto!important}}
 @media (max-width:359px){.cta{display:none!important}}
@@ -39,14 +46,14 @@ section[id]{scroll-margin-top:76px}
 
 <div style="font-family: 'Inter', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #0D171C; background: #EEF5F6">
 
-<div class="dark" style="background: #0D171C; color: #B4C8CE; font-size: 14px; border-bottom: 1px solid #1D2B33">
-<div style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(20px, 4vw, 60px); display: flex; align-items: center; justify-content: space-between; gap: 16px">
-<p style="margin: 0">For licensed stores, wholesalers and distributors</p>
-<p style="margin: 0; flex: none; font-weight: 600; color: #EEF5F6">21+ only</p>
+<div class="dark" style="background: #000000; color: #FFFFFF; border-bottom: 1px solid #1D2B33">
+<div class="warn" style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(20px, 4vw, 60px); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4px 16px">
+<p style="margin: 0; grid-column: 2; text-align: center; text-wrap: balance; font-family: Arial, sans-serif; font-weight: 700; font-size: clamp(15px, 1.4vw, 19px); line-height: 1.35">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</p>
+<p class="age" style="margin: 0; text-align: right; white-space: nowrap; font-size: 15px; font-weight: 600; color: #FFFFFF">21+ only</p>
 </div>
 </div>
 
-<header class="dark" style="position: sticky; top: 0; z-index: 20; background: #070D12; color: #EEF5F6; border-bottom: 1px solid #1D2B33">
+<header class="dark" style="position: sticky; top: 0; z-index: 20; margin-bottom: -77px; background: rgba(7,13,18,0.92); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); color: #EEF5F6; border-bottom: 1px solid rgba(180,200,206,0.16)">
 <div style="max-width: 1360px; margin: 0 auto; padding: 12px clamp(20px, 4vw, 60px); min-height: 76px; display: flex; align-items: center; gap: 12px">
 <a href="#top" style="display: flex; align-items: center; min-height: 44px; margin-right: auto"><img src="img/yara-logo-white.svg" alt="YARA" style="width: clamp(108px, 11vw, 148px); height: auto; display: block"></a>
 <nav class="nav" aria-label="Main" style="display: flex; gap: 32px; margin-right: 24px; font-size: 16px; font-weight: 500">
@@ -56,7 +63,7 @@ section[id]{scroll-margin-top:76px}
 <a href="#specs" style="min-height: 44px; display: flex; align-items: center">Specs and packs</a>
 <a href="#flavors" style="min-height: 44px; display: flex; align-items: center">Flavors</a>
 </nav>
-<a class="cta" href="#inquiry" style="flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; background: #8EF2EA; color: #0D171C; font-size: 16px; font-weight: 600; text-decoration: none">Get pricing</a>
+<a class="cta" href="#inquiry" style="flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid rgba(142,242,234,0.65); background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; text-decoration: none">Get pricing</a>
 <button class="menu-btn" type="button" data-click="toggleMenu" aria-expanded="false" data-expanded="menuOpen" aria-controls="menu" style="flex: none; align-items: center; justify-content: center; min-width: 76px; min-height: 48px; padding: 0 14px; border: 1.5px solid #66848F; border-radius: 8px; background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; cursor: pointer"><span data-t="menuLabel"></span></button>
 </div>
 <div data-show="menuOpen" hidden><nav id="menu" class="menu nav-m" aria-label="Menu" style="border-top: 1px solid #1D2B33; padding: 6px clamp(20px, 4vw, 60px) 18px; display: flex; flex-direction: column">
@@ -70,33 +77,35 @@ section[id]{scroll-margin-top:76px}
 </header>
 
 <div class="dark" style="position: relative; isolation: isolate; overflow: hidden; background: #070D12; color: #EEF5F6">
-<div class="hero-bg" aria-hidden="true" style="position: absolute; z-index: -1; top: 0; left: calc(50% - 334px); width: 1200px; height: 100%; background: url('img/hero-flex.webp') center top / 1200px auto no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 8%, rgba(0,0,0,0.2) 24%, #000 34%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 8%, rgba(0,0,0,0.2) 24%, #000 34%, #000 88%, transparent 100%)"></div>
+<div class="hero-bg" aria-hidden="true" style="position: absolute; z-index: -2; top: -62px; left: calc(50% - 389px); width: 1240px; height: 992px; background: url('img/hero-stage.webp') center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgba(0,0,0,0.14) 14%, rgba(0,0,0,0.3) 25%, #000 34%, #000 86%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, rgba(0,0,0,0.14) 14%, rgba(0,0,0,0.3) 25%, #000 34%, #000 86%, transparent 100%)"></div>
+<div class="hero-shade" aria-hidden="true" style="position: absolute; z-index: -1; left: 0; right: 0; bottom: 0; height: 230px; background: linear-gradient(180deg, rgba(7,13,18,0), rgba(7,13,18,0.82) 62%, #070D12)"></div>
 
 <section id="top">
-<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; align-items: center; gap: 0 48px">
-<div style="flex: 1 1 480px; min-width: 0; padding: 48px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 26px">
-<h1 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 78px); line-height: 1.02; letter-spacing: -0.025em; text-wrap: balance">The kit has no nicotine. Your tax bill shows it.</h1>
-<p style="margin: 0; max-width: 34em; font-size: 20px; line-height: 1.5; color: #CFDEE2">YARA Flex kits ship with 0% nicotine. In states that tax only nicotine products, the vape tax does not land on the kit. You keep that money.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
-<a href="#inquiry" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; border-radius: 8px; background: #8EF2EA; color: #0D171C; font-weight: 600; text-decoration: none">Get wholesale pricing</a>
-<a href="#savings" style="display: inline-flex; align-items: center; min-height: 44px; color: #EEF5F6; font-weight: 500; text-underline-offset: 5px">Work out your savings</a>
+<div style="max-width: 1360px; margin: 0 auto; padding: 77px clamp(20px, 4vw, 60px) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0 48px">
+<div style="flex: 1 1 480px; min-width: 0; padding: 48px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h1 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: clamp(42px, 5vw, 72px); line-height: 1.03; letter-spacing: -0.032em"><span style="display: block; max-width: 7em">The kit has no&nbsp;nicotine.</span><span style="display: block; max-width: 7em; color: #8FAAB3">Your tax bill shows it.</span></h1>
+<p class="lede" style="margin: 0; max-width: 27em; font-size: 19px; line-height: 1.55; color: #B4C8CE">YARA Flex kits ship with 0% nicotine. In states that tax only nicotine products, the vape tax does not land on the kit. You keep that money.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px">
+<a class="btn1" href="#inquiry" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 8px; box-shadow: 0 14px 44px -14px rgba(142,242,234,0.26); background: #8EF2EA; color: #0D171C; font-weight: 600; text-decoration: none">Get wholesale pricing</a>
+<a class="btn2" href="#savings" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 26px; border: 1px solid rgba(180,200,206,0.42); border-radius: 8px; color: #EEF5F6; font-weight: 500; text-decoration: none">Work out your savings</a>
 </div>
 </div>
-<div class="hero-gap" role="img" aria-label="Two black YARA Flex 75K kits, one turned to show its screen, on a dark stage with light trails" style="flex: 1 1 480px; min-width: 0; height: 620px"></div>
+<div class="hero-gap" role="img" aria-label="Two black YARA Flex 75K kits, one turned to show its screen, on a dark stage with light trails" style="flex: 1 1 480px; min-width: 0; height: 646px"></div>
 </div>
 </section>
 
-<div style="border-top: 1px solid rgba(142,242,234,0.22); background: rgba(7,13,18,0.78)">
-<div style="max-width: 1360px; margin: 0 auto; padding: 30px clamp(20px, 4vw, 60px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 22px 32px">
-<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">75,000</p><p style="margin: 4px 0 0; color: #B4C8CE">puffs per kit</p></div>
-<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1; color: #8EF2EA">0%</p><p style="margin: 4px 0 0; color: #B4C8CE">nicotine in the kit</p></div>
-<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">15</p><p style="margin: 4px 0 0; color: #B4C8CE">flavors</p></div>
-<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">6</p><p style="margin: 4px 0 0; color: #B4C8CE">device colors</p></div>
+<div>
+<div aria-hidden="true" style="height: 1px; background: linear-gradient(90deg, transparent, rgba(180,200,206,0.34) 18%, rgba(180,200,206,0.34) 82%, transparent)"></div>
+<div style="max-width: 1360px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 60px) 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 22px 32px">
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; line-height: 1.1">75,000</p><p style="margin: 3px 0 0; font-size: 15px; color: #B4C8CE">puffs per kit</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; line-height: 1.1; color: #8EF2EA">0%</p><p style="margin: 3px 0 0; font-size: 15px; color: #B4C8CE">nicotine in the kit</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; line-height: 1.1">15</p><p style="margin: 3px 0 0; font-size: 15px; color: #B4C8CE">flavors</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em; line-height: 1.1">6</p><p style="margin: 3px 0 0; font-size: 15px; color: #B4C8CE">device colors</p></div>
 </div>
 </div>
 </div>
 
-<div aria-hidden="true" style="height: 4px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
+<div aria-hidden="true" style="height: 2px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
 
 <section id="cases" style="background: #FFFFFF">
 <div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
@@ -305,7 +314,7 @@ section[id]{scroll-margin-top:76px}
 <p style="margin: 24px 0 0; max-width: 52em; font-size: 15px; color: #475963">Rates checked in December 2026. Tax rules change and depend on how a product is sold. Confirm your state's rule with a tax professional before you order. Your state isn't listed? <a href="#inquiry" style="font-weight: 600">Ask us about it</a>.</p>
 </section>
 
-<div aria-hidden="true" style="height: 4px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
+<div aria-hidden="true" style="height: 2px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
 
 <section id="specs" class="dark" style="background: #0D171C; color: #EEF5F6">
 <div style="position: relative; overflow: hidden">
