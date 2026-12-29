@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>YARA Flex wholesale homepage</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500..800;1,800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#EEF5F6}
+a{color:#0B6B6B}a:hover{color:#0D171C}
+*{box-sizing:border-box}
+input,select,button{font:inherit}
+:focus-visible{outline:3px solid #0B6B6B;outline-offset:3px}
+.dark :focus-visible{outline-color:#8EF2EA}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+section[id]{scroll-margin-top:76px}
+#top{scroll-margin-top:200px}
+.nav a,.foot a{text-decoration:none;color:#EEF5F6}
+.nav a:hover,.foot a:hover{color:#EEF5F6;text-decoration:underline;text-decoration-color:#8EF2EA;text-decoration-thickness:2px;text-underline-offset:7px}
+.cta:hover{background:#C6F9F5!important}
+.menu-btn{display:none}
+.band-pic{display:none}
+@media (max-width:1199px){.band-bg{display:none}.band-txt{min-height:0!important;padding-top:56px!important}.band-pic{display:block;margin-top:20px;aspect-ratio:1620/925;max-height:560px;width:100%;background:url('img/band-specs.webp') 16.4% 50% / 190.5% auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%)}
+.flow{min-height:0!important;padding:48px 0 20px}.foot-bg{display:flex;flex-direction:column-reverse}.foot-bg>div:last-child{width:100%}.flow-bg{position:relative!important;left:auto!important;width:100%!important;height:auto!important;aspect-ratio:1800/704;background:url('img/band-flow.webp') 57.9% 50% / 152.8% auto no-repeat!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important}}
+@media (max-width:1100px){.hero-bg{display:none}.hero-gap{flex:0 0 calc(100% + 2*clamp(20px,4vw,60px))!important;margin:0 calc(-1*clamp(20px,4vw,60px));height:clamp(540px,58vw,640px)!important;background:url('img/hero-flex.webp') center top / max(927px,100vw) auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 60px,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 60px,#000 88%,transparent 100%)}}
+@media (max-width:980px){.nav{display:none!important}.menu-btn{display:inline-flex}}
+@media (min-width:981px){.menu{display:none!important}.copy{margin-left:auto!important}}
+@media (max-width:359px){.cta{display:none!important}}
+.range{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:transparent;cursor:pointer}
+.range::-webkit-slider-runnable-track{height:12px;border-radius:6px;border:1.5px solid #6F8791;background:linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)}
+.range::-moz-range-track{height:12px;border-radius:6px;border:1.5px solid #6F8791;background:linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-11.5px;border-radius:50%;background:#0D171C;border:3px solid #FFFFFF;box-shadow:0 1px 4px rgba(13,23,28,.4)}
+.range::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#0D171C;border:3px solid #FFFFFF;box-shadow:0 1px 4px rgba(13,23,28,.4)}
+</style>
+</head>
+<body>
+
+<div style="font-family: 'Inter', Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #0D171C; background: #EEF5F6">
+
+<div class="dark" style="background: #0D171C; color: #B4C8CE; font-size: 14px; border-bottom: 1px solid #1D2B33">
+<div style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(20px, 4vw, 60px); display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<p style="margin: 0">For licensed stores, wholesalers and distributors</p>
+<p style="margin: 0; flex: none; font-weight: 600; color: #EEF5F6">21+ only</p>
+</div>
+</div>
+
+<header class="dark" style="position: sticky; top: 0; z-index: 20; background: #070D12; color: #EEF5F6; border-bottom: 1px solid #1D2B33">
+<div style="max-width: 1360px; margin: 0 auto; padding: 12px clamp(20px, 4vw, 60px); min-height: 76px; display: flex; align-items: center; gap: 12px">
+<a href="#top" style="display: flex; align-items: center; min-height: 44px; margin-right: auto"><img src="img/yara-logo-white.svg" alt="YARA" style="width: clamp(108px, 11vw, 148px); height: auto; display: block"></a>
+<nav class="nav" aria-label="Main" style="display: flex; gap: 32px; margin-right: 24px; font-size: 16px; font-weight: 500">
+<a href="#cases" style="min-height: 44px; display: flex; align-items: center">Value cases</a>
+<a href="#savings" style="min-height: 44px; display: flex; align-items: center">Savings</a>
+<a href="#markets" style="min-height: 44px; display: flex; align-items: center">Markets</a>
+<a href="#specs" style="min-height: 44px; display: flex; align-items: center">Specs and packs</a>
+<a href="#flavors" style="min-height: 44px; display: flex; align-items: center">Flavors</a>
+</nav>
+<a class="cta" href="#inquiry" style="flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 8px; background: #8EF2EA; color: #0D171C; font-size: 16px; font-weight: 600; text-decoration: none">Get pricing</a>
+<button class="menu-btn" type="button" data-click="toggleMenu" aria-expanded="false" data-expanded="menuOpen" aria-controls="menu" style="flex: none; align-items: center; justify-content: center; min-width: 76px; min-height: 48px; padding: 0 14px; border: 1.5px solid #66848F; border-radius: 8px; background: transparent; color: #EEF5F6; font-size: 16px; font-weight: 600; cursor: pointer"><span data-t="menuLabel"></span></button>
+</div>
+<div data-show="menuOpen" hidden><nav id="menu" class="menu nav-m" aria-label="Menu" style="border-top: 1px solid #1D2B33; padding: 6px clamp(20px, 4vw, 60px) 18px; display: flex; flex-direction: column">
+<a href="#cases" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Value cases</a>
+<a href="#savings" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Savings</a>
+<a href="#markets" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Markets</a>
+<a href="#specs" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Specs and packs</a>
+<a href="#flavors" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; border-bottom: 1px solid #1D2B33; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Flavors</a>
+<a href="#inquiry" data-click="closeMenu" style="min-height: 56px; display: flex; align-items: center; color: #EEF5F6; text-decoration: none; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; font-weight: 700">Contact</a>
+</nav></div>
+</header>
+
+<div class="dark" style="position: relative; isolation: isolate; overflow: hidden; background: #070D12; color: #EEF5F6">
+<div class="hero-bg" aria-hidden="true" style="position: absolute; z-index: -1; top: 0; left: calc(50% - 334px); width: 1200px; height: 100%; background: url('img/hero-flex.webp') center top / 1200px auto no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 8%, rgba(0,0,0,0.2) 24%, #000 34%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 8%, rgba(0,0,0,0.2) 24%, #000 34%, #000 88%, transparent 100%)"></div>
+
+<section id="top">
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; align-items: center; gap: 0 48px">
+<div style="flex: 1 1 480px; min-width: 0; padding: 48px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 26px">
+<h1 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 78px); line-height: 1.02; letter-spacing: -0.025em; text-wrap: balance">The kit has no nicotine. Your tax bill shows it.</h1>
+<p style="margin: 0; max-width: 34em; font-size: 20px; line-height: 1.5; color: #CFDEE2">YARA Flex kits ship with 0% nicotine. In states that tax only nicotine products, the vape tax does not land on the kit. You keep that money.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<a href="#inquiry" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; border-radius: 8px; background: #8EF2EA; color: #0D171C; font-weight: 600; text-decoration: none">Get wholesale pricing</a>
+<a href="#savings" style="display: inline-flex; align-items: center; min-height: 44px; color: #EEF5F6; font-weight: 500; text-underline-offset: 5px">Work out your savings</a>
+</div>
+</div>
+<div class="hero-gap" role="img" aria-label="Two black YARA Flex 75K kits, one turned to show its screen, on a dark stage with light trails" style="flex: 1 1 480px; min-width: 0; height: 620px"></div>
+</div>
+</section>
+
+<div style="border-top: 1px solid rgba(142,242,234,0.22); background: rgba(7,13,18,0.78)">
+<div style="max-width: 1360px; margin: 0 auto; padding: 30px clamp(20px, 4vw, 60px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 22px 32px">
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">75,000</p><p style="margin: 4px 0 0; color: #B4C8CE">puffs per kit</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1; color: #8EF2EA">0%</p><p style="margin: 4px 0 0; color: #B4C8CE">nicotine in the kit</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">15</p><p style="margin: 4px 0 0; color: #B4C8CE">flavors</p></div>
+<div><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1">6</p><p style="margin: 4px 0 0; color: #B4C8CE">device colors</p></div>
+</div>
+</div>
+</div>
+
+<div aria-hidden="true" style="height: 4px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
+
+<section id="cases" style="background: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 60px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance; flex: 1 1 460px">The same 500 kits, two tax bills</h2>
+<p style="margin: 0; flex: 1 1 340px; color: #3B4C57">These are examples, not YARA prices: $10 per kit, with or without nicotine inside, and $2 for each nicotine pod bought separately.</p>
+</div>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 64px 80px">
+<div>
+<div style="padding-bottom: 18px; border-bottom: 2px solid #0D171C; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px">
+<h3 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Minnesota, 95% tax</h3>
+<p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; padding: 5px 12px; border-radius: 6px; background: #E9F396; color: #0D171C">Saves $2,800</p>
+</div>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 32px">
+<div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px"><p style="margin: 0; font-weight: 600">Kit with nicotine inside</p><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; font-size: 26px">$9,750</p></div>
+<div aria-hidden="true" style="margin-top: 12px; display: flex; gap: 2px; height: 28px"><div style="width: 51.28%; background: #2F4552; border-radius: 0 4px 4px 0"></div><div style="width: 48.72%; background: #BD87F9; border-radius: 4px"></div></div>
+<p style="margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; color: #3B4C57"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #2F4552"></span>Products $5,000</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #BD87F9"></span>State tax $4,750</span></p>
+</div>
+<div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px"><p style="margin: 0; font-weight: 600">YARA Flex kit and nicotine pod</p><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; font-size: 26px">$6,950</p></div>
+<div aria-hidden="true" style="margin-top: 12px; display: flex; gap: 2px; height: 28px"><div style="width: 61.54%; background: #2F4552; border-radius: 0 4px 4px 0"></div><div style="width: 9.74%; background: #BD87F9; border-radius: 4px"></div></div>
+<p style="margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; color: #3B4C57"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #2F4552"></span>Products $6,000</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #BD87F9"></span>State tax $950</span></p>
+</div>
+</div>
+<p style="margin: 30px 0 0; color: #3B4C57">That is $5.60 on every kit, to keep as margin or to pass on to your stores as a lower price.</p>
+</div>
+<div>
+<div style="padding-bottom: 18px; border-bottom: 2px solid #0D171C; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px">
+<h3 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Colorado, 56% tax</h3>
+<p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; padding: 5px 12px; border-radius: 6px; background: #E9F396; color: #0D171C">Saves $1,240</p>
+</div>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 32px">
+<div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px"><p style="margin: 0; font-weight: 600">Kit with nicotine inside</p><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; font-size: 26px">$7,800</p></div>
+<div aria-hidden="true" style="margin-top: 12px; display: flex; gap: 2px; height: 28px"><div style="width: 51.28%; background: #2F4552; border-radius: 0 4px 4px 0"></div><div style="width: 28.72%; background: #BD87F9; border-radius: 4px"></div></div>
+<p style="margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; color: #3B4C57"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #2F4552"></span>Products $5,000</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #BD87F9"></span>State tax $2,800</span></p>
+</div>
+<div>
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px"><p style="margin: 0; font-weight: 600">YARA Flex kit and nicotine pod</p><p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; font-size: 26px">$6,560</p></div>
+<div aria-hidden="true" style="margin-top: 12px; display: flex; gap: 2px; height: 28px"><div style="width: 61.54%; background: #2F4552; border-radius: 0 4px 4px 0"></div><div style="width: 5.74%; background: #BD87F9; border-radius: 4px"></div></div>
+<p style="margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; color: #3B4C57"><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #2F4552"></span>Products $6,000</span><span style="display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="flex: none; width: 12px; height: 12px; border-radius: 3px; background: #BD87F9"></span>State tax $560</span></p>
+</div>
+</div>
+<p style="margin: 30px 0 0; color: #3B4C57">The tax goes up to 62% in July 2027. The saving on this order then grows to $1,480. Colorado uses the manufacturer's list price, taken here as $10 and $2.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="savings" style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Put your own order through it</h2>
+<p style="margin: 0; max-width: 32em; color: #3B4C57">Pick a state and type your prices. The invoice compares a kit with nicotine inside to a YARA Flex kit with the nicotine pod bought separately.</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p id="state-label" style="margin: 0; font-weight: 600">State tax on nicotine vapes</p>
+<div role="group" aria-labelledby="state-label" style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" data-click="pickMN" aria-pressed="false" data-pressed="isMN" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #0D171C; cursor: pointer; font-weight: 600; " data-bg="bgMN" data-fg="fgMN">Minnesota 95%</button>
+<button type="button" data-click="pickCO" aria-pressed="false" data-pressed="isCO" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #0D171C; cursor: pointer; font-weight: 600; " data-bg="bgCO" data-fg="fgCO">Colorado 56%</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 18px; align-items: end">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Kits in the order<input type="number" min="0" step="5" value="500" data-input="setKits" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; color: #0D171C; font-weight: 500"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Price per kit ($)<input type="number" min="0" step="0.5" value="10" data-input="setPrice" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; color: #0D171C; font-weight: 500"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Price per nicotine pod ($)<input type="number" min="0" step="0.5" value="2" data-input="setCell" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; color: #0D171C; font-weight: 500"></label>
+</div>
+<p style="margin: 0; font-size: 15px; color: #475963">The prices shown are examples, not YARA prices. Colorado uses the manufacturer's list price.</p>
+</div>
+
+<div style="flex: 1.35 1 440px; min-width: 0; background: #FFFFFF; border-radius: 4px; box-shadow: 0 1px 2px rgba(13,23,28,0.12), 0 24px 60px -24px rgba(13,23,28,0.28); padding: clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-bottom: 18px; border-bottom: 2px solid #0D171C">
+<p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 24px">Your order, two ways</p>
+<p style="margin: 0; color: #475963; align-self: center"><span data-t="stateName"></span>, <span data-t="kitsText"></span> kits</p>
+</div>
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; font-variant-numeric: tabular-nums; font-size: 17px">
+<thead><tr>
+<th scope="col" style="width: 40%; text-align: left; padding: 16px 0; font-weight: 500; color: #475963; font-size: 15px; border-bottom: 1px solid #D3E0E3; vertical-align: bottom">Line</th>
+<th scope="col" style="width: 30%; text-align: right; padding: 16px 0 16px 12px; font-weight: 600; font-size: 15px; border-bottom: 1px solid #D3E0E3; vertical-align: bottom">Kit with nicotine inside</th>
+<th scope="col" style="width: 30%; text-align: right; padding: 16px 0 16px 12px; font-weight: 600; font-size: 15px; color: #0B6B6B; border-bottom: 1px solid #D3E0E3; vertical-align: bottom">YARA Flex kit and nicotine pod</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 0; border-bottom: 1px solid #D3E0E3">Kits</th><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3"><span data-t="kitCost"></span></td><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3"><span data-t="kitCost"></span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 0; border-bottom: 1px solid #D3E0E3">State tax on kits</th><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3"><span data-t="kitTax"></span></td><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3; font-weight: 600; color: #0B6B6B">$0</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 0; border-bottom: 1px solid #D3E0E3">Nicotine pods</th><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3; color: #475963">Included</td><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3"><span data-t="cellCost"></span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 0; border-bottom: 1px solid #D3E0E3">State tax on nicotine pods</th><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3; color: #475963">Included</td><td style="text-align: right; padding: 15px 0 15px 12px; border-bottom: 1px solid #D3E0E3"><span data-t="cellTax"></span></td></tr>
+</tbody>
+<tfoot><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 18px 0; border-top: 2px solid #0D171C">Order total</th><td style="text-align: right; font-weight: 600; padding: 18px 0 18px 12px; border-top: 2px solid #0D171C"><span data-t="totalA"></span></td><td style="text-align: right; font-weight: 600; padding: 18px 0 18px 12px; border-top: 2px solid #0D171C"><span data-t="totalB"></span></td></tr></tfoot>
+</table>
+</div>
+<div aria-live="polite" style="margin-top: 10px; padding: 22px 24px; border-radius: 4px; background: #0D171C; color: #EEF5F6; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px">
+<p style="margin: 0; font-size: 18px"><span data-t="resultLabel"></span></p>
+<p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #E9F396; font-variant-numeric: tabular-nums"><span data-t="diff"></span></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="wholesale" style="background: #DCEBEC">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Less tax sitting in your warehouse</h2>
+<p style="margin: 0; max-width: 34em; color: #3B4C57">A distributor pays vape tax on stock coming in, before a single kit is sold. Here is the cash behind 1,000 kits in Minnesota, which is 10 shipping cartons.</p>
+<p style="margin: 0; max-width: 34em; color: #3B4C57">With YARA Flex, $5,600 of that cash stays free for other stock.</p>
+<p style="margin: 0; max-width: 34em; color: #3B4C57">Kits open the account. Flavor pods and nicotine pods keep it ordering.</p>
+</div>
+<div style="flex: 1.35 1 440px; min-width: 0; overflow-x: auto">
+<table class="t" style="width: 100%; font-variant-numeric: tabular-nums; font-size: 17px">
+<thead><tr>
+<th scope="col" style="width: 36%; text-align: left; padding: 14px 0; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C; vertical-align: bottom">1,000 kits in stock</th>
+<th scope="col" style="width: 32%; text-align: right; padding: 14px 0 14px 12px; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C; vertical-align: bottom">Kit with nicotine inside</th>
+<th scope="col" style="width: 32%; text-align: right; padding: 14px 0 14px 12px; font-size: 15px; font-weight: 600; color: #0B6B6B; border-bottom: 2px solid #0D171C; vertical-align: bottom; text-wrap: balance">YARA Flex kit and nicotine pod</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 17px 0; border-bottom: 1px solid #A6C0C5">Kits</th><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">$10,000</td><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">$10,000</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 17px 0; border-bottom: 1px solid #A6C0C5">Nicotine pods</th><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">Included</td><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">$2,000</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 17px 0; border-bottom: 1px solid #A6C0C5">State tax</th><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">$9,500</td><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #A6C0C5">$1,900</td></tr>
+</tbody>
+<tfoot><tr><th scope="row" style="text-align: left; font-weight: 600; padding: 20px 0; border-top: 2px solid #0D171C">Cash tied up</th><td style="text-align: right; padding: 20px 0 20px 12px; border-top: 2px solid #0D171C; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(21px, 2.2vw, 30px)">$19,500</td><td style="text-align: right; padding: 20px 0 20px 12px; border-top: 2px solid #0D171C; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(21px, 2.2vw, 30px)">$13,900</td></tr></tfoot>
+</table>
+</div>
+</div>
+</section>
+
+<section id="stores" style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Your store decides where the $5.60 goes</h2>
+<p style="margin: 0; max-width: 34em; color: #3B4C57">Say a kit with nicotine inside sells for $30 in Minnesota. With tax, it costs the store $19.50. A YARA Flex kit and a nicotine pod cost $13.90. Lower the shelf price, keep the margin, or split it.</p>
+<div style="max-width: 34em">
+<label for="share" style="font-weight: 600">Take off the shelf price: <span data-t="offText"></span></label>
+<input id="share" class="range" type="range" min="0" max="5.6" step="0.1" value="2.8" data-input="setOff" data-vt="offText" data-vt-after=" off the shelf price">
+<p aria-hidden="true" style="margin: 0; display: flex; justify-content: space-between; gap: 16px; font-size: 15px; color: #475963"><span>Store keeps it all</span><span style="text-align: right">Customer gets it all</span></p>
+</div>
+<p style="margin: 0; max-width: 34em; color: #3B4C57">Kits and pods arrive in displays of five. Tear off the front and set them on the counter.</p>
+</div>
+<div style="flex: 1.35 1 440px; min-width: 0; background: #FFFFFF; border-radius: 4px; box-shadow: 0 1px 2px rgba(13,23,28,0.12), 0 24px 60px -24px rgba(13,23,28,0.28); padding: clamp(20px, 3vw, 40px)">
+<table class="t" style="width: 100%; font-variant-numeric: tabular-nums; font-size: 17px">
+<thead><tr>
+<th scope="col" style="width: 34%; text-align: left; padding: 0 0 18px; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C; vertical-align: bottom">One sale</th>
+<th scope="col" style="width: 33%; text-align: right; padding: 0 0 18px 12px; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C; vertical-align: bottom">Kit with nicotine inside</th>
+<th scope="col" style="width: 33%; text-align: right; padding: 0 0 18px 12px; font-size: 15px; font-weight: 600; color: #0B6B6B; border-bottom: 2px solid #0D171C; vertical-align: bottom; text-wrap: balance">YARA Flex kit and nicotine pod</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 17px 0; border-bottom: 1px solid #D3E0E3">Customer pays</th><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #D3E0E3">$30.00</td><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #D3E0E3; font-weight: 600"><span data-t="shelf"></span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 17px 0; border-bottom: 1px solid #D3E0E3">Store cost, with tax</th><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #D3E0E3">$19.50</td><td style="text-align: right; padding: 17px 0 17px 12px; border-bottom: 1px solid #D3E0E3">$13.90</td></tr>
+</tbody>
+</table>
+<div aria-live="polite" style="margin-top: 10px; padding: 22px 24px; border-radius: 4px; background: #0D171C; color: #EEF5F6; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px">
+<p style="margin: 0; font-size: 18px">Store keeps<span style="display: block; font-size: 15px; color: #B4C8CE">$10.50 with nicotine inside</span></p>
+<p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; font-size: 44px; color: #E9F396"><span data-t="keep"></span></p>
+</div>
+<p style="margin: 20px 0 0; font-size: 15px; color: #475963">The $30 price is also an example. This leaves out the wholesaler's own markup and sales tax.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<h2 style="margin: 0; max-width: 18em; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Three products. Only one has nicotine.</h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 40px 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="height: 268px; background: #FFFFFF; border: 1px solid #D3E0E3; border-radius: 12px; display: flex; align-items: center; justify-content: center"><img src="img/box-blue-razz-ice.webp" alt="YARA Flex starter kit box in Blue Razz Ice" style="height: 250px; width: auto; display: block"></div>
+<h3 style="margin: 8px 0 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">The kit</h3>
+<p style="margin: 0; color: #3B4C57">A rechargeable device and one flavor pod. 0% nicotine, printed on the front of every box.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="height: 268px; background: #FFFFFF; border: 1px solid #D3E0E3; border-radius: 12px; display: flex; align-items: center; justify-content: center"><img src="img/pod-mint.webp" alt="YARA Flex flavor pod in Miami Mint" style="height: 236px; width: auto; display: block"></div>
+<h3 style="margin: 8px 0 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">The flavor pod</h3>
+<p style="margin: 0; color: #3B4C57">Customers keep the device and come back for pods. Sold on its own in 15 flavors, also with 0% nicotine.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div data-picture-slot="" style="width: 100%; height: 268px; background: #DCEBEC; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #475963">Nicotine pod photo</div>
+<h3 style="margin: 8px 0 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">The nicotine pod</h3>
+<p style="margin: 0; color: #3B4C57">Optional and sold separately. It fits into the flavor pod, and the two slide into the device together. Nicotine tax applies to this pod and not to the whole kit.</p>
+<p style="margin: 4px 0 0; padding: 14px 16px; border: 2px solid #000000; background: #FFFFFF; color: #000000; font-family: Arial, sans-serif; font-weight: 700; font-size: 16px; line-height: 1.35">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="markets" style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 60px">
+<h2 style="margin: 0; flex: 1 1 420px; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Where the kit saves you tax, and where it doesn't</h2>
+<p style="margin: 0; flex: 1 1 340px; color: #3B4C57">Every state writes its own rule. Some tax only products with nicotine. Others tax every vape product, so the nicotine pod is an extra cost there.</p>
+</div>
+<div style="margin-top: 44px; overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 760px; font-size: 17px">
+<thead><tr>
+<th scope="col" style="width: 18%; text-align: left; padding: 14px 20px 14px 0; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C">State</th>
+<th scope="col" style="width: 20%; text-align: left; padding: 14px 20px 14px 0; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C">YARA Flex kit</th>
+<th scope="col" style="width: 27%; text-align: left; padding: 14px 20px 14px 0; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C">Tax on nicotine vapes</th>
+<th scope="col" style="width: 35%; text-align: left; padding: 14px 0; font-size: 15px; font-weight: 600; border-bottom: 2px solid #0D171C">Why</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">Minnesota</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC; font-weight: 600; color: #0B6B6B">No vape tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">95% of wholesale price</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Taxes products with a nicotine solution</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">Colorado</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC; font-weight: 600; color: #0B6B6B">No vape tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">56% of list price, 62% from July 2027</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Taxes products that contain nicotine</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">North Carolina</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC; font-weight: 600; color: #0B6B6B">No vape tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">$0.05 per mL</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Taxes liquid that contains nicotine</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">New York</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">Same tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">20% at retail</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Taxes vapor products with or without nicotine</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">Pennsylvania</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">Same tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">40% of the price to the retailer</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Covers vapor from nicotine or any other substance</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 20px 18px 0; font-weight: 600; border-bottom: 1px solid #C7D8DC">Nevada</th><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">Same tax</td><td style="padding: 18px 20px 18px 0; border-bottom: 1px solid #C7D8DC">30% of wholesale price</td><td style="padding: 18px 0; border-bottom: 1px solid #C7D8DC; color: #3B4C57">Covers nicotine or any other substance</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 24px 0 0; max-width: 52em; font-size: 15px; color: #475963">Rates checked in December 2026. Tax rules change and depend on how a product is sold. Confirm your state's rule with a tax professional before you order. Your state isn't listed? <a href="#inquiry" style="font-weight: 600">Ask us about it</a>.</p>
+</section>
+
+<div aria-hidden="true" style="height: 4px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
+
+<section id="specs" class="dark" style="background: #0D171C; color: #EEF5F6">
+<div style="position: relative; overflow: hidden">
+<div class="band-bg" aria-hidden="true" style="position: absolute; top: 0; left: calc(50% - 356px); width: 1335px; height: 400px; background: linear-gradient(180deg, rgba(13,23,28,0) 82%, #0D171C 99%), url('img/band-specs.webp') center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 150px, #000 82%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 150px, #000 82%, transparent 100%)"></div>
+<div class="band-txt" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px); min-height: 400px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 22px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em">Specs and<br>pack sizes</h2>
+<p style="margin: 0; color: #CFDEE2">Three power modes on one screen</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px"><li style="padding: 6px 14px; border-radius: 999px; background: #F0A3A6; color: #0D171C; font-size: 16px; font-weight: 600; line-height: 1.4">Boost</li><li style="padding: 6px 14px; border-radius: 999px; background: #A4ACEF; color: #0D171C; font-size: 16px; font-weight: 600; line-height: 1.4">Regular</li><li style="padding: 6px 14px; border-radius: 999px; background: #8BF3B0; color: #0D171C; font-size: 16px; font-weight: 600; line-height: 1.4">Eco</li></ul>
+</div>
+<div class="band-pic" role="img" aria-label="Three black YARA Flex 75K kits with the wave display, the middle one showing Boost, Regular and Eco modes"></div>
+</div>
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px) 56px">
+<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 56px 80px; align-items: start">
+<table class="t" style="width: 100%; font-size: 17px"><tbody>
+<tr><th scope="row" style="width: 42%; text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Puffs</th><td style="width: 58%; padding: 15px 0; border-bottom: 1px solid #2A3D47">75,000</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Nicotine in the kit</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">0%</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Coil</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Dual mesh</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Airflow</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Adjustable</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Charging</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">USB-C</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Battery</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">[BATTERY mAh]</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Pod volume</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">[POD mL]</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; color: #B4C8CE; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Authenticity</th><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">Scratch-to-verify label and batch number on every box</td></tr>
+</tbody></table>
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; font-size: 17px">
+<thead><tr>
+<th scope="col" style="width: 36%; text-align: left; padding: 15px 16px 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Display box</th>
+<th scope="col" style="width: 30%; text-align: left; padding: 15px 16px 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Holds</th>
+<th scope="col" style="width: 34%; text-align: left; padding: 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Size</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Kits</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">5 kits</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">172 × 76 × 108 mm</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Flavor pods</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">5 pods</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">122 × 38 × 108 mm</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Nicotine pods</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">50 nicotine pods, in 10 boxes of 5</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">127 × 135 × 95 mm</td></tr>
+</tbody></table>
+<table class="t" style="width: 100%; font-size: 17px; margin-top: 36px">
+<thead><tr>
+<th scope="col" style="width: 36%; text-align: left; padding: 15px 16px 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Shipping carton</th>
+<th scope="col" style="width: 30%; text-align: left; padding: 15px 16px 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Holds</th>
+<th scope="col" style="width: 34%; text-align: left; padding: 15px 0; font-size: 15px; font-weight: 600; border-bottom: 1px solid #66848F">Size</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Kits</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">100 kits</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">401 × 364 × 246 mm</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Flavor pods</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">100 pods</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">264 × 236 × 256 mm</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 500; padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">Nicotine pods</th><td style="padding: 15px 16px 15px 0; border-bottom: 1px solid #2A3D47">200 nicotine pods</td><td style="padding: 15px 0; border-bottom: 1px solid #2A3D47">274 × 165 × 220 mm</td></tr>
+</tbody></table>
+<p style="margin: 22px 0 0; color: #B4C8CE">Minimum order: [MINIMUM ORDER].</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="flavors" style="background: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em">15 flavors, one shelf</h2>
+<div style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(136px, 45%), 1fr)); gap: 28px 14px">
+<div><img src="img/box-miami-mint.webp" alt="YARA Flex Miami Mint kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Miami Mint</p></div>
+<div><img src="img/box-super-mint.webp" alt="YARA Flex Super Mint kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Super Mint</p></div>
+<div><img src="img/box-green-apple.webp" alt="YARA Flex Green Apple kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Green Apple</p></div>
+<div><img src="img/box-blue-razz-ice.webp" alt="YARA Flex Blue Razz Ice kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Blue Razz Ice</p></div>
+<div><img src="img/box-blue-rancher.webp" alt="YARA Flex Blue Rancher kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Blue Rancher</p></div>
+<div><img src="img/box-sour-neon-fab.webp" alt="YARA Flex Sour Neon Fab kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Sour Neon Fab</p></div>
+<div><img src="img/box-grape-ice.webp" alt="YARA Flex Grape Ice kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Grape Ice</p></div>
+<div><img src="img/box-mixed-berry.webp" alt="YARA Flex Mixed Berry kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Mixed Berry</p></div>
+<div><img src="img/box-watermelon-ice.webp" alt="YARA Flex Watermelon Ice kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Watermelon Ice</p></div>
+<div><img src="img/box-strawberry-watermelon.webp" alt="YARA Flex Strawberry Watermelon kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Strawberry Watermelon</p></div>
+<div><img src="img/box-white-strawberry.webp" alt="YARA Flex White Strawberry kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">White Strawberry</p></div>
+<div><img src="img/box-juicy-peach.webp" alt="YARA Flex Juicy Peach kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Juicy Peach</p></div>
+<div><img src="img/box-mango-bomb.webp" alt="YARA Flex Mango Bomb kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Mango Bomb</p></div>
+<div><img src="img/box-banana-taffy.webp" alt="YARA Flex Banana Taffy kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">Banana Taffy</p></div>
+<div><img src="img/box-white-gami.webp" alt="YARA Flex White Gami kit box" style="width: 100%; height: auto; display: block"><p style="margin: 8px 0 0; font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center">White Gami</p></div>
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 12px"><p style="margin: 0; font-weight: 600; line-height: 1.35">Not sure what sells near you?</p><a href="#inquiry" style="font-weight: 600; min-height: 44px; display: flex; align-items: center">Ask for a mix</a></div>
+</div>
+</div>
+</section>
+
+<section id="inquiry" style="background: #DCEBEC">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Get wholesale pricing for your state</h2>
+<p style="margin: 0; max-width: 30em; color: #3B4C57">Tell us where you sell and how much you move. We reply with pricing, pack sizes and the tax rule for your state.</p>
+<p style="margin: 0">[SALES EMAIL]<br>[SALES PHONE]</p>
+</div>
+<form data-submit="send" style="flex: 1.3 1 440px; min-width: 0; background: #FFFFFF; border-radius: 12px; padding: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Business name<input type="text" autocomplete="organization" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Your name<input type="text" autocomplete="name" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Email<input type="email" autocomplete="email" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">State<input type="text" autocomplete="address-level1" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Type of business<select style="width: 100%; height: 52px; padding: 0 12px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"><option>Store</option><option>Chain of stores</option><option>Wholesaler</option><option>Distributor</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Kits per month<input type="number" min="0" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
+<label style="grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 12px; min-height: 44px"><input type="checkbox" style="width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: #0B6B6B"><span>I am 21 or older and I buy for a licensed business.</span></label>
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px">
+<button type="submit" style="min-height: 54px; padding: 0 28px; border: 0; border-radius: 8px; background: #0D171C; color: #EEF5F6; font-weight: 600; cursor: pointer">Get wholesale pricing</button>
+<div data-show="sent" hidden><p role="status" style="margin: 0; color: #3B4C57">Design preview: this form is not connected yet, so nothing was sent.</p></div>
+</div>
+</form>
+</div>
+</section>
+
+<footer class="dark foot" style="background: #070D12; color: #B4C8CE">
+<div class="foot-bg" style="position: relative; overflow: hidden; background: #070D12; border-bottom: 1px solid #1D2B33">
+<div class="flow-bg" role="img" aria-label="Three black YARA Flex 75K kits floating in a swirl of light" style="position: absolute; top: 0; left: calc(50% - 408px); width: 1172px; height: 300px; background: url('img/band-flow.webp') center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 84%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 84%, transparent 100%)"></div>
+<div style="position: relative; max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px)">
+<p class="flow" style="margin: 0; min-height: 300px; display: flex; align-items: center; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-style: italic; font-size: clamp(52px, 7vw, 104px); line-height: 0.95; letter-spacing: -0.03em; color: #FFFFFF"><span style="max-width: 5.2em">Find your flow.</span></p>
+</div>
+</div>
+<div style="max-width: 1360px; margin: 0 auto; padding: 48px clamp(20px, 4vw, 60px) 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 44px 40px">
+<div style="grid-column: span 2; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<a href="#top" style="display: flex; align-items: center; min-height: 44px"><img src="img/yara-logo-white.svg" alt="YARA, back to top" style="width: 172px; height: auto; display: block"></a>
+<p style="margin: 0; max-width: 24em">YARA Flex kits and flavor pods with 0% nicotine, for licensed stores, wholesalers and distributors.</p>
+</div>
+<nav aria-label="On this page">
+<h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 600; line-height: 1.4; color: #8FAAB3">On this page</h2>
+<a href="#cases" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Value cases</a>
+<a href="#savings" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Savings</a>
+<a href="#markets" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Markets</a>
+<a href="#specs" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Specs and packs</a>
+<a href="#flavors" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Flavors</a>
+</nav>
+<nav aria-label="Your business">
+<h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 600; line-height: 1.4; color: #8FAAB3">Your business</h2>
+<a href="#stores" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">For stores</a>
+<a href="#wholesale" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">For wholesalers</a>
+<a href="#inquiry" style="min-height: 44px; display: flex; align-items: center; font-weight: 500">Get wholesale pricing</a>
+</nav>
+<div>
+<h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 600; line-height: 1.4; color: #8FAAB3">Contact</h2>
+<p style="margin: 0; padding: 9px 0; font-weight: 500; color: #EEF5F6">[SALES EMAIL]</p>
+<p style="margin: 0; padding: 9px 0; font-weight: 500; color: #EEF5F6">[SALES PHONE]</p>
+<p style="margin: 0; padding: 9px 0; font-weight: 500; color: #EEF5F6">[ADDRESS]</p>
+</div>
+</div>
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 60px) 40px">
+<div style="border-top: 1px solid #2A3D47; padding-top: 28px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 28px; font-size: 15px">
+<p style="margin: 0; flex: none; width: 60px; height: 60px; border: 2px solid #EEF5F6; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #EEF5F6">21+</p>
+<div style="flex: 1 1 260px; min-width: 0; max-width: 50em; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0">For adults 21 and older. YARA sells to licensed businesses only. Keep out of reach of children and pets.</p>
+<p style="margin: 0">Tax information on this page is general and is not tax or legal advice.</p>
+</div>
+<p class="copy" style="margin: 0">© 2026 [COMPANY LEGAL NAME]</p>
+</div>
+</div>
+</footer>
+</div>
+
+<script>
+// Small stand-in for the Design canvas runtime, so the page works as a plain file.
+class DCLogic { constructor(p) { this.props = p || {}; } setState(s) { Object.assign(this.state, s); draw(); } }
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { st: 'MN', kits: '500', price: '10', cell: '2', off: '2.8', sent: false, menu: false };
+}
+renderVals() {
+const s = this.state;
+const rate = s.st === 'MN' ? 0.95 : 0.56;
+const num = (v) => { const n = parseFloat(v); return isFinite(n) && n > 0 ? n : 0; };
+const money = (x) => { const n = Math.round(x * 100) / 100; return '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
+const kits = Math.floor(num(s.kits));
+const kitCost = kits * num(s.price);
+const cellCost = kits * num(s.cell);
+const kitTax = kitCost * rate;
+const cellTax = cellCost * rate;
+const totalA = kitCost + kitTax;
+const totalB = kitCost + cellCost + cellTax;
+const d = totalA - totalB;
+const off$ = Math.min(5.6, Math.max(0, parseFloat(s.off) || 0));
+const cents = (x) => '$' + (Math.round(x * 100) / 100).toFixed(2);
+const on = '#0D171C', off = '#FFFFFF';
+return {
+kits: s.kits, price: s.price, cell: s.cell,
+setKits: (e) => this.setState({ kits: e.target.value }),
+setPrice: (e) => this.setState({ price: e.target.value }),
+setCell: (e) => this.setState({ cell: e.target.value }),
+pickMN: () => this.setState({ st: 'MN' }),
+pickCO: () => this.setState({ st: 'CO' }),
+isMN: s.st === 'MN', isCO: s.st === 'CO',
+bgMN: s.st === 'MN' ? on : off, fgMN: s.st === 'MN' ? off : on,
+bgCO: s.st === 'CO' ? on : off, fgCO: s.st === 'CO' ? off : on,
+stateName: s.st === 'MN' ? 'Minnesota' : 'Colorado',
+kitsText: kits.toLocaleString('en-US'),
+kitCost: money(kitCost), kitTax: money(kitTax),
+cellCost: money(cellCost), cellTax: money(cellTax),
+totalA: money(totalA), totalB: money(totalB),
+resultLabel: d >= 0 ? 'You keep on this order' : 'YARA Flex costs more here',
+diff: money(Math.abs(d)),
+off: s.off, offText: cents(off$),
+setOff: (e) => this.setState({ off: e.target.value }),
+shelf: cents(30 - off$), keep: cents(30 - off$ - 13.9),
+menuOpen: s.menu, menuLabel: s.menu ? 'Close' : 'Menu',
+toggleMenu: () => this.setState({ menu: !this.state.menu }),
+closeMenu: () => this.setState({ menu: false }),
+sent: s.sent,
+send: (e) => { e.preventDefault(); this.setState({ sent: true }); }
+};
+}
+}
+const app = new Component({});
+const all = (a) => document.querySelectorAll('[' + a + ']');
+function draw() {
+const v = app.renderVals();
+all('data-t').forEach((e) => { e.textContent = v[e.dataset.t]; });
+all('data-vt').forEach((e) => e.setAttribute('aria-valuetext', v[e.dataset.vt] + e.dataset.vtAfter));
+all('data-pressed').forEach((e) => e.setAttribute('aria-pressed', String(v[e.dataset.pressed])));
+all('data-expanded').forEach((e) => e.setAttribute('aria-expanded', String(v[e.dataset.expanded])));
+all('data-bg').forEach((e) => { e.style.background = v[e.dataset.bg]; e.style.color = v[e.dataset.fg]; });
+all('data-show').forEach((e) => { e.hidden = !v[e.dataset.show]; });
+}
+all('data-click').forEach((e) => e.addEventListener('click', () => app.renderVals()[e.dataset.click]()));
+all('data-input').forEach((e) => e.addEventListener('input', (ev) => app.renderVals()[e.dataset.input](ev)));
+all('data-submit').forEach((e) => e.addEventListener('submit', (ev) => app.renderVals()[e.dataset.submit](ev)));
+draw();
+</script>
+</body>
+</html>
