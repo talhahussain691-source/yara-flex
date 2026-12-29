@@ -31,6 +31,9 @@ section[id]{scroll-margin-top:76px}
 @media (max-width:1199px){.band-bg{display:none}.band-txt{min-height:0!important;padding-top:56px!important}.band-pic{display:block;margin-top:20px;aspect-ratio:1620/925;max-height:560px;width:100%;background:url('img/band-specs.webp') 16.4% 50% / 190.5% auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 84%,transparent 100%)}
 .flow{min-height:0!important;padding:48px 0 20px}.foot-bg{display:flex;flex-direction:column-reverse}.foot-bg>div:last-child{width:100%}.flow-bg{position:relative!important;left:auto!important;width:100%!important;height:auto!important;aspect-ratio:1800/704;background:url('img/band-flow.webp') 57.9% 50% / 152.8% auto no-repeat!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 18%)!important}}
 @media (max-width:1100px){.hero-bg,.hero-shade{display:none}.hero-gap{flex:0 0 calc(100% + 2*clamp(20px,4vw,60px))!important;margin:-24px calc(-1*clamp(20px,4vw,60px)) 0;height:clamp(560px,60vw,680px)!important;background:url('img/hero-stage.webp') center calc(-.09*max(927px,100vw)) / max(927px,100vw) auto no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 80px,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 80px,#000 84%,transparent 100%)}}
+@media (max-width:960px){.calc-bg{bottom:auto!important;height:760px!important;background:linear-gradient(180deg,rgba(7,13,18,.72) 0,rgba(7,13,18,.84) 60%,#070D12 100%),url('img/light-trail.webp') 60% 50% / cover no-repeat!important}
+.form-bg{top:40px!important;left:0!important;width:100%!important;height:420px!important;opacity:.36;background-size:cover!important}
+.wave-bg{width:620px!important;height:413px!important;top:-130px!important;right:-250px!important;opacity:.4!important}}
 @media (max-width:420px){.btn1,.btn2{width:100%;justify-content:center}}
 @media (max-width:980px){.nav{display:none!important}.menu-btn{display:inline-flex}}
 @media (min-width:981px){.menu{display:none!important}.copy{margin-left:auto!important}}
@@ -108,7 +111,8 @@ section[id]{scroll-margin-top:76px}
 
 <div aria-hidden="true" style="height: 2px; background: linear-gradient(90deg, #E9F396, #8BF3B0 18%, #8EF2EA 45%, #A4ACEF 78%, #BD87F9)"></div>
 
-<section id="products">
+<section id="products" style="position: relative; isolation: isolate; overflow: hidden">
+<div class="wave-bg" aria-hidden="true" style="position: absolute; z-index: -1; top: -150px; right: -40px; width: 900px; height: 600px; opacity: 0.55; background: url('img/waves.svg') center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(180deg, #000 76%, transparent 88%); mask-image: linear-gradient(180deg, #000 76%, transparent 88%)"></div>
 <div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
 <h2 style="margin: 0; max-width: 18em; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Three products. Only one has nicotine.</h2>
 <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 40px 32px">
@@ -180,17 +184,19 @@ section[id]{scroll-margin-top:76px}
 </div>
 </section>
 
-<section id="savings" style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px)">
+<section id="savings" style="position: relative; isolation: isolate; overflow: hidden; background: #070D12">
+<div class="calc-bg" aria-hidden="true" style="position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(7,13,18,0.9) 0, rgba(7,13,18,0.8) 38%, rgba(7,13,18,0.1) 62%), url('img/light-trail.webp') center / cover no-repeat"></div>
+<div style="max-width: 1360px; margin: 0 auto; padding: 72px clamp(20px, 4vw, 60px)">
 <div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div class="dark" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px; color: #EEF5F6">
 <h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Put your own order through it</h2>
-<p style="margin: 0; max-width: 32em; color: #3B4C57">It opens with 1,000 kits, which is 10 shipping cartons. Change the state, the quantity and the prices to match yours.</p>
-<p style="margin: 0; max-width: 32em; color: #3B4C57">A distributor pays vape tax on stock coming in, before a single kit is sold. Less tax leaves more cash for other stock.</p>
+<p style="margin: 0; max-width: 32em; color: #CFDEE2">It opens with 1,000 kits, which is 10 shipping cartons. Change the state, the quantity and the prices to match yours.</p>
+<p style="margin: 0; max-width: 32em; color: #CFDEE2">A distributor pays vape tax on stock coming in, before a single kit is sold. Less tax leaves more cash for other stock.</p>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <p id="state-label" style="margin: 0; font-weight: 600">State tax on nicotine vapes</p>
 <div role="group" aria-labelledby="state-label" style="display: flex; flex-wrap: wrap; gap: 10px">
-<button type="button" data-click="pickMN" aria-pressed="false" data-pressed="isMN" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #0D171C; cursor: pointer; font-weight: 600; " data-bg="bgMN" data-fg="fgMN">Minnesota 95%</button>
-<button type="button" data-click="pickCO" aria-pressed="false" data-pressed="isCO" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #0D171C; cursor: pointer; font-weight: 600; " data-bg="bgCO" data-fg="fgCO">Colorado 56%</button>
+<button type="button" data-click="pickMN" aria-pressed="false" data-pressed="isMN" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #8EF2EA; cursor: pointer; font-weight: 600; " data-bg="bgMN" data-fg="fgMN">Minnesota 95%</button>
+<button type="button" data-click="pickCO" aria-pressed="false" data-pressed="isCO" style="min-height: 48px; padding: 0 18px; border-radius: 8px; border: 1.5px solid #8EF2EA; cursor: pointer; font-weight: 600; " data-bg="bgCO" data-fg="fgCO">Colorado 56%</button>
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 18px; align-items: end">
@@ -198,7 +204,7 @@ section[id]{scroll-margin-top:76px}
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Price per kit ($)<input type="number" min="0" step="0.5" value="10" data-input="setPrice" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; color: #0D171C; font-weight: 500"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Price per nicotine pod ($)<input type="number" min="0" step="0.5" value="2" data-input="setCell" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; color: #0D171C; font-weight: 500"></label>
 </div>
-<p style="margin: 0; font-size: 15px; color: #475963">The starting prices are examples, not YARA prices. For Colorado, enter the manufacturer's list price.</p>
+<p style="margin: 0; font-size: 15px; color: #CFDEE2">The starting prices are examples, not YARA prices. For Colorado, enter the manufacturer's list price.</p>
 </div>
 
 <div style="flex: 1.35 1 440px; min-width: 0; background: #FFFFFF; border-radius: 4px; box-shadow: 0 1px 2px rgba(13,23,28,0.12), 0 24px 60px -24px rgba(13,23,28,0.28); padding: clamp(20px, 3vw, 40px)">
@@ -225,6 +231,7 @@ section[id]{scroll-margin-top:76px}
 <div aria-live="polite" style="margin-top: 10px; padding: 22px 24px; border-radius: 4px; background: #0D171C; color: #EEF5F6; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px">
 <p style="margin: 0; font-size: 18px"><span data-t="resultLabel"></span></p>
 <p style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #E9F396; font-variant-numeric: tabular-nums"><span data-t="diff"></span></p>
+</div>
 </div>
 </div>
 </div>
@@ -352,11 +359,12 @@ section[id]{scroll-margin-top:76px}
 </div>
 </section>
 
-<section id="inquiry" style="background: #DCEBEC">
+<section id="inquiry" style="position: relative; isolation: isolate; overflow: hidden; background: #070D12">
+<div class="form-bg" aria-hidden="true" style="position: absolute; z-index: -1; top: 150px; left: -60px; width: 1240px; height: 682px; transform: scaleX(-1); background: url('img/light-trail.webp') center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(270deg, #000 55%, transparent), linear-gradient(180deg, transparent 6%, #000 30%); -webkit-mask-composite: source-in; mask-image: linear-gradient(270deg, #000 55%, transparent), linear-gradient(180deg, transparent 6%, #000 30%); mask-composite: intersect"></div>
 <div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
-<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div class="dark" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px; color: #EEF5F6">
 <h2 style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-weight: 800; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Get wholesale pricing for your state</h2>
-<p style="margin: 0; max-width: 30em; color: #3B4C57">Tell us where you sell and how much you move. We reply with pricing, pack sizes and the tax rule for your state.</p>
+<p style="margin: 0; max-width: 30em; color: #CFDEE2">Tell us where you sell and how much you move. We reply with pricing, pack sizes and the tax rule for your state.</p>
 </div>
 <form data-submit="send" style="flex: 1.3 1 440px; min-width: 0; background: #FFFFFF; border-radius: 12px; padding: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 20px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Business name<input type="text" autocomplete="organization" style="width: 100%; height: 52px; padding: 0 14px; border: 1.5px solid #6F8791; border-radius: 8px; background: #FFFFFF; font-weight: 400"></label>
@@ -437,7 +445,7 @@ const totalB = kitCost + cellCost + cellTax;
 const d = totalA - totalB;
 const off$ = Math.min(5.6, Math.max(0, parseFloat(s.off) || 0));
 const cents = (x) => '$' + (Math.round(x * 100) / 100).toFixed(2);
-const on = '#0D171C', off = '#FFFFFF';
+const on = '#8EF2EA', off = 'transparent', ink = '#0D171C', light = '#EEF5F6';
 return {
 kits: s.kits, price: s.price, cell: s.cell,
 setKits: (e) => this.setState({ kits: e.target.value }),
@@ -446,8 +454,8 @@ setCell: (e) => this.setState({ cell: e.target.value }),
 pickMN: () => this.setState({ st: 'MN' }),
 pickCO: () => this.setState({ st: 'CO' }),
 isMN: s.st === 'MN', isCO: s.st === 'CO',
-bgMN: s.st === 'MN' ? on : off, fgMN: s.st === 'MN' ? off : on,
-bgCO: s.st === 'CO' ? on : off, fgCO: s.st === 'CO' ? off : on,
+bgMN: s.st === 'MN' ? on : off, fgMN: s.st === 'MN' ? ink : light,
+bgCO: s.st === 'CO' ? on : off, fgCO: s.st === 'CO' ? ink : light,
 stateName: s.st === 'MN' ? 'Minnesota' : 'Colorado',
 kitsText: kits.toLocaleString('en-US'),
 kitCost: money(kitCost), kitTax: money(kitTax),
